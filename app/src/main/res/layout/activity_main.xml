@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black_dp"
+    android:clipToPadding="false"
+    android:scrollbarThumbVertical="@null">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SMART REMINDER"
+            android:textColor="@color/indigo_glow"
+            android:textStyle="bold"
+            android:letterSpacing="0.2"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Helloo!!!"
+            android:textColor="@color/white"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="What should I remind you about?"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:layout_marginBottom="36dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginHorizontal="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TASK TITLE"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etTitle"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/edittext_bg"
+                android:hint="What's on your mind? (e.g. Assignment)"
+                android:textColorHint="#4B5563"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/white"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DESCRIPTION"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:background="@drawable/edittext_bg"
+                android:hint="Add more details here..."
+                android:textColorHint="#4B5563"
+                android:padding="16dp"
+                android:gravity="top"
+                android:textColor="@color/white"
+                android:layout_marginBottom="28dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/surface_variant"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:id="@+id/btnGetLocation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:background="?attr/selectableItemBackground">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="LIVE GPS STREAM"
+                        android:textColor="@color/indigo_glow"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Active Zone"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <TextView
+                        android:id="@+id/tvLocationDisplay"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="LAT: 0.0000 | LONG: 0.0000"
+                        android:textColor="@color/text_secondary"
+                        android:layout_marginTop="12dp"
+                        android:fontFamily="monospace"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <EditText
+                android:id="@+id/etTime"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/edittext_bg"
+                android:hint="Scheduled Trigger (HH:MM)"
+                android:textColorHint="#4B5563"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/white"
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
+                android:id="@+id/etPriority"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/edittext_bg"
+                android:hint="Priority Override (High/Low)"
+                android:textColorHint="#4B5563"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/white"
+                android:layout_marginBottom="36dp"/>
+
+            <Button
+                android:id="@+id/btnAddReminder"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="SET REMINDER"
+                android:textStyle="bold"
+                android:letterSpacing="0.1"
+                android:backgroundTint="@color/indigo_glow"
+                app:cornerRadius="18dp"
+                android:textColor="@color/black_dp"
+                android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:id="@+id/btnViewReminders"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="YOUR SCHEDULED REMINDERS"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:textColor="@color/text_secondary"
+                android:letterSpacing="0.1"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
